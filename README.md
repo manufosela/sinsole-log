@@ -3,7 +3,7 @@
 > **Advanced logging system with categories, filters, and production debugging support**
 
 [![NPM Version](https://img.shields.io/npm/v/sinsole-advanced.svg)](https://www.npmjs.com/package/sinsole-advanced)
-[![License](https://img.shields.io/npm/l/sinsole-advanced.svg)](https://github.com/Geniova-Technologies/sinsole-advanced/blob/main/LICENSE)
+[![License](https://img.shields.io/npm/l/sinsole-advanced.svg)](https://github.com/manufosela/sinsole-log/blob/main/LICENSE)
 [![Downloads](https://img.shields.io/npm/dm/sinsole-advanced.svg)](https://www.npmjs.com/package/sinsole-advanced)
 
 Transform your debugging experience with **categorized logging**, **smart filtering**, and **production-safe debugging**. Say goodbye to console.log chaos!
@@ -305,7 +305,7 @@ sd.stats();           // See usage patterns
 
 ## 🤝 Contributing
 
-We welcome contributions! Please see our [GitHub repository](https://github.com/Geniova-Technologies/sinsole-advanced) for:
+We welcome contributions! Please see our [GitHub repository](https://github.com/manufosela/sinsole-log) for:
 
 - 🐛 Bug reports
 - 💡 Feature requests  
@@ -314,7 +314,7 @@ We welcome contributions! Please see our [GitHub repository](https://github.com/
 
 ## 📄 License
 
-MIT © [Geniova Technologies](https://github.com/Geniova-Technologies)
+MIT © [Geniova Technologies](https://github.com/manufosela)
 
 ---
 
@@ -322,6 +322,6 @@ MIT © [Geniova Technologies](https://github.com/Geniova-Technologies)
 
 **⭐ Star us on GitHub if Sinsole Advanced helps your debugging!**
 
-[GitHub](https://github.com/Geniova-Technologies/sinsole-advanced) • [NPM](https://www.npmjs.com/package/sinsole-advanced) • [Issues](https://github.com/Geniova-Technologies/sinsole-advanced/issues)
+[GitHub](https://github.com/manufosela/sinsole-log) • [NPM](https://www.npmjs.com/package/sinsole-advanced) • [Issues](https://github.com/manufosela/sinsole-log/issues)
 
 </div>
