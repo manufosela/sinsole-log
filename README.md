@@ -1,14 +1,14 @@
-# Sinsole Advanced 🚀
+# SinsoleLog 🚀
 
 > **Advanced logging system with categories, filters, and production debugging support**
 
-[![NPM Version](https://img.shields.io/npm/v/sinsole-advanced.svg)](https://www.npmjs.com/package/sinsole-advanced)
-[![License](https://img.shields.io/npm/l/sinsole-advanced.svg)](https://github.com/manufosela/sinsole-log/blob/main/LICENSE)
-[![Downloads](https://img.shields.io/npm/dm/sinsole-advanced.svg)](https://www.npmjs.com/package/sinsole-advanced)
+[![NPM Version](https://img.shields.io/npm/v/sinsole-log.svg)](https://www.npmjs.com/package/sinsole-log)
+[![License](https://img.shields.io/npm/l/sinsole-log.svg)](https://github.com/manufosela/sinsole-log/blob/main/LICENSE)
+[![Downloads](https://img.shields.io/npm/dm/sinsole-log.svg)](https://www.npmjs.com/package/sinsole-log)
 
 Transform your debugging experience with **categorized logging**, **smart filtering**, and **production-safe debugging**. Say goodbye to console.log chaos!
 
-## 🌟 Why Sinsole Advanced?
+## 🌟 Why SinsoleLog?
 
 **Before (console.log chaos):**
 ```javascript
@@ -34,7 +34,7 @@ sinsole.log('Component rendered', 'RENDER');
 ## 📦 Installation
 
 ```bash
-npm install sinsole-advanced
+npm install sinsole-log
 ```
 
 ## 🎭 Interactive Demo
@@ -47,14 +47,14 @@ npm install sinsole-advanced
 
 ```bash
 # After installation
-cd node_modules/sinsole-advanced
+cd node_modules/sinsole-log
 npm run serve-demo    # Open browser to http://localhost:8080
 ```
 
 ## ⚡ Quick Start
 
 ```javascript
-import { sinsole } from 'sinsole-advanced';
+import { sinsole } from 'sinsole-log';
 
 // 1. Basic categorized logging
 sinsole.log('User authenticated successfully', 'AUTH');
@@ -294,7 +294,7 @@ sinsole.error('Connection failed', 'DB');
 logger.info('User logged in');
 logger.error('Payment failed');
 
-// After (Sinsole Advanced)
+// After (SinsoleLog)
 sinsole.info('User logged in', 'AUTH');
 sinsole.error('Payment failed', 'PAYMENT');
 
@@ -320,8 +320,8 @@ MIT © [Geniova Technologies](https://github.com/manufosela)
 
 <div align="center">
 
-**⭐ Star us on GitHub if Sinsole Advanced helps your debugging!**
+**⭐ Star us on GitHub if SinsoleLog helps your debugging!**
 
-[GitHub](https://github.com/manufosela/sinsole-log) • [NPM](https://www.npmjs.com/package/sinsole-advanced) • [Issues](https://github.com/manufosela/sinsole-log/issues)
+[GitHub](https://github.com/manufosela/sinsole-log) • [NPM](https://www.npmjs.com/package/sinsole-log) • [Issues](https://github.com/manufosela/sinsole-log/issues)
 
 </div>

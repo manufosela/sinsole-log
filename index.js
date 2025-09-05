@@ -1,5 +1,5 @@
 /**
- * Sinsole Advanced - Sistema de logging avanzado con categorías y filtros
+ * SinsoleLog - Sistema de logging avanzado con categorías y filtros
  * @version 2.1.0
  * @author Geniova Technologies
  * @license MIT
@@ -45,7 +45,7 @@ export const LogLevels = {
 };
 
 /**
- * Clase principal de Sinsole Advanced
+ * Clase principal de SinsoleLog
  */
 class SinsoleAdvanced {
   constructor() {
@@ -474,7 +474,7 @@ class SinsoleAdvanced {
    * Muestra ayuda completa y detallada
    */
   showHelp() {
-    console.log('%c🔧 Sinsole Advanced v2.1 - Complete Help Guide', 'font-size: 18px; font-weight: bold; color: #2196F3; background: #f0f8ff; padding: 8px; border-radius: 4px;');
+    console.log('%c🔧 SinsoleLog v1.0.0 - Complete Help Guide', 'font-size: 18px; font-weight: bold; color: #2196F3; background: #f0f8ff; padding: 8px; border-radius: 4px;');
     console.log('');
     
     // === BASIC USAGE ===
@@ -653,7 +653,7 @@ class SinsoleAdvanced {
     const stackLines = err.stack.split('\n');
     const callerLine = stackLines.find(line =>
       !line.includes('sinsole') &&
-      !line.includes('sinsole-advanced') &&
+      !line.includes('sinsole-log') &&
       (line.includes('at ') || line.includes('@'))
     );
     

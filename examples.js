@@ -1,5 +1,5 @@
 /**
- * Ejemplos prácticos de uso de Sinsole Advanced
+ * Ejemplos prácticos de uso de SinsoleLog
  * Importa este archivo para ver ejemplos en acción
  */
 
@@ -195,7 +195,7 @@ export function advancedConfigExample() {
 // ============================================
 export async function runAllExamples() {
   console.clear();
-  console.log('%c🎭 Sinsole Advanced - Ejemplos Completos', 'font-size: 20px; font-weight: bold; color: #2196F3; background: #f0f8ff; padding: 10px; border-radius: 5px;');
+  console.log('%c🎭 SinsoleLog - Ejemplos Completos', 'font-size: 20px; font-weight: bold; color: #2196F3; background: #f0f8ff; padding: 10px; border-radius: 5px;');
   console.log('');
   
   webAppExample();

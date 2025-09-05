@@ -1,6 +1,6 @@
 {
-  "name": "sinsole-advanced",
-  "version": "2.0.0",
+  "name": "sinsole-log",
+  "version": "1.0.0",
   "description": "Advanced logging system with categories, filters, and production debugging support",
   "main": "index.js",
   "module": "index.js",
