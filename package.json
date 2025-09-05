@@ -1,0 +1,52 @@
+{
+  "name": "sinsole-advanced",
+  "version": "2.0.0",
+  "description": "Advanced logging system with categories, filters, and production debugging support",
+  "main": "index.js",
+  "module": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "cp ../sinsole-advanced.js index.js",
+    "prepublishOnly": "npm run build",
+    "demo": "echo \"Open demo.html in your browser to see examples\"",
+    "examples": "node -e \"import('./examples.js').then(m => m.runAllExamples())\"",
+    "serve-demo": "python3 -m http.server 8080 || python -m SimpleHTTPServer 8080"
+  },
+  "keywords": [
+    "logging",
+    "debug",
+    "console",
+    "development",
+    "debugging",
+    "logger",
+    "categories",
+    "filter",
+    "production-debug",
+    "browser",
+    "frontend"
+  ],
+  "author": "Geniova Technologies",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Geniova-Technologies/sinsole-advanced.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Geniova-Technologies/sinsole-advanced/issues"
+  },
+  "homepage": "https://github.com/Geniova-Technologies/sinsole-advanced#readme",
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE",
+    "demo.html",
+    "examples.js"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
